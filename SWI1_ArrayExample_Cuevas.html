@@ -1,0 +1,70 @@
+<!Doctype html>
+<html lang="eng">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width-device-width, initial-scale=1.0">
+        <meta name="keywords"  content="HTML5, HTML 5, Semantics">
+        <title>My First HTML Page </title>
+        <!--filename:SWI1_ArrayExample_Cuevas.html-->
+        <style>
+        /*styling for webpage*/
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        h2 {
+            color: #333;
+        }
+
+        input{
+            padding: 8px;
+            width: 200px;
+        }
+
+        button {
+            padding: 8px 12px;
+            margin: 5px;
+            cursor: pointer;
+        }
+
+        ul {
+            margin-top: 15px;
+            padding: 0px;
+        }
+
+        li {
+            list-style-type: none;
+            background-color: #f0f0f0;
+            margin: 5px 0px;
+            padding: 10px;
+            border-radius: 5px;
+        }
+    </style>
+    </head>
+    <body>
+        <h2>Javascript Array Excample</h2>
+        <Input type="text" id="iteminput" placeholder="Enter an item"> <!--type into the textbox for the item to add-->
+        <button onclick="additem()">Add Item</button> <!--click button to add item-->
+        <button onclick="removeItem()">Remove Item</button> <!--click button to remove item-->
+
+        <ul id="itemlist"></ul>
+
+        <!-- Javascript for adding or removing of list items -->
+        <script>
+            let fruits = ["apple", "melon", "watermelon"]; // declare the array fruits with initial elements
+
+            function displayItems() {  // function for displaying the list items
+                let list = document.getElementById("itemList"); // to get the tag/element with itemList id --> ul
+
+                list.innerHTML = ""; // set innerHTML of list to blank
+
+                for (let index = 0; index < fruits.length; index++) { // dynamically create li and add it to the unordered list
+                    let li = document.createElement("li");
+                    li.textContent = fruits[index]; // assign every li the fruits array element
+                    list.appendChild(li);
+                }
+            }
+        </script>
+    </body>
+</html>
